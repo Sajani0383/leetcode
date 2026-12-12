@@ -1,13 +1,13 @@
 # LeetCode solutions in C++.
 
-**Solved problems: 23 unique problem numbers across 24 non-empty solution files.** Problem 26 has two checked-in copies. The checked-in `Day2/sorted_array_to_binary_search_tree.cpp` file is empty and excluded from the solved count.
+**Solved problems: 23.**
 
 ## Arrays and two pointers
 
 | Problem | Solution |
 |---|---|
 | 11. Container With Most Water | [Day3/container_with_same_water.cpp](Day3/container_with_same_water.cpp) |
-| 26. Remove Duplicates from Sorted Array | [Day1/remove_duplicates_from_sorted_array.cpp](Day1/remove_duplicates_from_sorted_array.cpp) · [Day2 copy](Day2/remove_duplicates_from_sorted_array.cpp) |
+| 26. Remove Duplicates from Sorted Array | [Day1/remove_duplicates_from_sorted_array.cpp](Day1/remove_duplicates_from_sorted_array.cpp) |
 | 27. Remove Element | [Day1/remove_element.cpp](Day1/remove_element.cpp) |
 | 80. Remove Duplicates from Sorted Array II | [Day1/remove_duplicates_from_sorted_array_2.cpp](Day1/remove_duplicates_from_sorted_array_2.cpp) |
 | 88. Merge Sorted Array | [Day1/merge_sorted_array.cpp](Day1/merge_sorted_array.cpp) |
